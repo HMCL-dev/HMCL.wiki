@@ -1,4 +1,4 @@
-> HMCL是一款Minecraft启动器，拥有上十万的用户，已于早期已GPL v3协议开源，很多人吐槽看不懂HMCL源代码，现特给出简单的代码结构示意。
+> HMCL是一款Minecraft启动器，拥有上十万的用户，已于早期以GPL v3协议开源，很多人吐槽看不懂HMCL源代码，现特给出简单的代码结构示意。
 
 ### HMC共用代码
 org.jackhuang.hellominecraft.*（除launcher包以外）都是HMCSM和HMCL共用的工具类，包含：
