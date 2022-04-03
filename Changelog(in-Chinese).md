@@ -1,3 +1,5 @@
+更新日志已迁移至 https://hmcl.huangyuhui.net/changelog/stable.html 和 https://hmcl.huangyuhui.net/changelog/dev.html
+
 2016-3-? v2.4.1
  * Fix ?？?
 
