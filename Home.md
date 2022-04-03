@@ -50,7 +50,7 @@ You can also submit your suggestions here.
 
    他将告诉你如何安装 Optifine 来使用光影。
    
-6. [排错指南](debug.md)
+6. [排错指南](https://wifi-left.github.io/HMCL-docs-website/?pg=debug.md)
 
    他将告诉你游戏中一些简单报错的修复方法。
 
