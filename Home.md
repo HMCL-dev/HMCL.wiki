@@ -74,7 +74,7 @@ You can also submit your suggestions here.
 
 ## 其他
 
-1. [为 HMCL 做出贡献](contribution.md)
+1. [为 HMCL 做出贡献](https://wifi-left.github.io/HMCL-docs-website/?pg=contribution.md)
 2. [HMCL GitHub 地址](http://github.com/huanghongxun/HMCL)
 3. [HMCL 帮助文档 GitHub 地址](http://github.com/huanghongxun/HMCL-docs)
 4. [HMCL 官网](http://hmcl.huangyuhui.net)
